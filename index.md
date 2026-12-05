@@ -4,11 +4,13 @@ layout: about
 
 # 👋 About Me
 
-Hello! I am a Ph.D. student in Artificial Intelligence at the School of Computer Science, Wuhan University. My current research focuses on image perception and reasoning for Multimodal Large Language Models.
+I am a final-year Ph.D. student in Artificial Intelligence at the School of Computer Science, Wuhan University. My research focuses on visual perception and reasoning in multimodal large language models.
+
+**I am currently looking for full-time opportunities.** If you know of a role where my work on multimodal AI and visual reasoning could be a good fit, I would be happy to [hear from you](mailto:wangwenbin97@whu.edu.cn).
 
 I am interested in building AI systems that can perceive the visual world more precisely and reason about it more reliably. Despite recent progress in multimodal large language models (MLLMs), current AI systems still struggle with fine-grained visual details, high-resolution images, spatial reasoning in visual evidence. I believe that advancing visual intelligence requires more than recognizing objects or generating descriptions; AI systems should be able to identify critical visual evidence, understand complex visual structures, and reason over what they see.
 
-To this end, my recent work explores *spatial reasoning* (coming soon), *high-resolution image perception* ([RAP](https://arxiv.org/abs/2503.01222) and [HR-Bench](https://ojs.aaai.org/index.php/AAAI/article/view/32852)), and [*AIGC detection*](https://arxiv.org/abs/2602.21716). I have authored or co-authored more than ten papers in leading conferences and journals, including **ICML, NeurIPS, CVPR, ACM MM, AAAI, Pattern Recognition**. Previously, I interned at Tencent YouTu Lab and Hikvision.
+To this end, my recent work explores *spatial reasoning* ([WRAP](https://arxiv.org/abs/2611.40532)), *high-resolution image perception* ([RAP](https://arxiv.org/abs/2503.01222) and [HR-Bench](https://ojs.aaai.org/index.php/AAAI/article/view/32852)), and [*AIGC detection*](https://arxiv.org/abs/2602.21716). I have authored or co-authored more than ten papers in leading conferences and journals, including **ICML, NeurIPS, CVPR, ACM MM, AAAI, Pattern Recognition**. Previously, I interned at Tencent YouTu Lab and Hikvision.
 
 ***My long-term goal is to develop AI systems with stronger, more reliable, and more efficient visual perception and reasoning capabilities.***
 {: .short-bio}
@@ -17,6 +19,8 @@ To this end, my recent work explores *spatial reasoning* (coming soon), *high-re
 
 - **Multimodal Large Language Models**
   
+  Programmable 3D spatial reasoning from video - [WRAP (arXiv 2026)](https://arxiv.org/abs/2611.40532).
+
   8K image benchmark - [HR-Bench (*AAAI 2025*)](https://ojs.aaai.org/index.php/AAAI/article/view/32852).
 
   High-resolution image perception methods - [$DC^2$ (*AAAI 2025*)](https://ojs.aaai.org/index.php/AAAI/article/view/32852) & [***RAP*** (ICML 2025)](https://arxiv.org/abs/2503.01222).
